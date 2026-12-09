@@ -9,7 +9,7 @@
     "productos_principales_o_individuales": 1893,
     "variantes": 2915,
     "categorias": 62,
-    "agotados": 819
+    "agotados": 820
   },
   "categorias": [
     {
@@ -16812,8 +16812,8 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2025-04-04T20:01:43.357-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/813aa4"
