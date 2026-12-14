@@ -11444,7 +11444,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 65,
+        "cantidad": 64,
         "disponible": true
       },
       "actualizado": "2026-10-03T11:29:27.524-05:00",
@@ -122579,7 +122579,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 18,
+        "cantidad": 17,
         "disponible": true
       },
       "actualizado": "2026-12-04T23:31:45.266-05:00",
