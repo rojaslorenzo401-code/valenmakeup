@@ -9,7 +9,7 @@
     "productos_principales_o_individuales": 1887,
     "variantes": 2916,
     "categorias": 62,
-    "agotados": 892
+    "agotados": 893
   },
   "categorias": [
     {
@@ -103799,8 +103799,8 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2026-07-31T00:06:10.486-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/7d397c"
@@ -103883,7 +103883,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 34,
+        "cantidad": 33,
         "disponible": true
       },
       "actualizado": "2025-11-27T16:37:20.373-05:00",
