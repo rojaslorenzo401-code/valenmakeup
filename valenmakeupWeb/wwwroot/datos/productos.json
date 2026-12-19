@@ -9,7 +9,7 @@
     "productos_principales_o_individuales": 1885,
     "variantes": 2916,
     "categorias": 62,
-    "agotados": 912
+    "agotados": 914
   },
   "categorias": [
     {
@@ -31309,7 +31309,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 230,
+        "cantidad": 229,
         "disponible": true
       },
       "actualizado": "2024-03-15T16:08:07.065-05:00",
@@ -31387,7 +31387,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 17,
+        "cantidad": 16,
         "disponible": true
       },
       "actualizado": "2024-03-15T16:08:07.142-05:00",
@@ -36344,7 +36344,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 11,
+        "cantidad": 10,
         "disponible": true
       },
       "actualizado": "2025-09-30T13:43:54.147-05:00",
@@ -40408,8 +40408,8 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2026-11-20T23:01:51.084-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/0d2d10"
@@ -41547,8 +41547,8 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2026-07-27T23:11:31.908-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/71e26a"
@@ -41580,7 +41580,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2026-07-27T23:11:31.861-05:00",
@@ -71181,7 +71181,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 14,
+        "cantidad": 13,
         "disponible": true
       },
       "actualizado": "2025-11-15T02:47:07.629-05:00",
@@ -71264,7 +71264,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 53,
+        "cantidad": 52,
         "disponible": true
       },
       "actualizado": "2026-04-13T22:03:11.618-05:00",
@@ -84595,7 +84595,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 20,
+        "cantidad": 19,
         "disponible": true
       },
       "actualizado": "2025-08-27T19:33:23.853-05:00",
@@ -86477,7 +86477,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 11,
+        "cantidad": 10,
         "disponible": true
       },
       "actualizado": "2025-08-27T19:06:02.691-05:00",
@@ -105376,7 +105376,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 9,
+        "cantidad": 8,
         "disponible": true
       },
       "actualizado": "2024-10-19T00:19:54.044-05:00",
@@ -112286,7 +112286,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 0,
+        "cantidad": -1,
         "disponible": false
       },
       "actualizado": "2025-11-28T23:45:44.836-05:00",
@@ -113291,7 +113291,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 2,
         "disponible": true
       },
       "actualizado": "2025-04-27T14:07:01.485-05:00",
@@ -115260,7 +115260,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 2,
         "disponible": true
       },
       "actualizado": "2025-11-14T14:33:21.092-05:00",
@@ -115293,7 +115293,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 9,
+        "cantidad": 8,
         "disponible": true
       },
       "actualizado": "2025-10-27T09:48:10.636-05:00",
@@ -142526,7 +142526,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 49,
+        "cantidad": 48,
         "disponible": true
       },
       "actualizado": "2024-12-02T12:05:55.061-05:00",
