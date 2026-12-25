@@ -9,7 +9,7 @@
     "productos_principales_o_individuales": 1877,
     "variantes": 2917,
     "categorias": 62,
-    "agotados": 938
+    "agotados": 946
   },
   "categorias": [
     {
@@ -6775,7 +6775,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2026-09-06T14:08:31.739-05:00",
@@ -7183,7 +7183,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 48,
+        "cantidad": 47,
         "disponible": true
       },
       "actualizado": "2026-12-24T13:26:19.581-05:00",
@@ -21928,7 +21928,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 2,
         "disponible": true
       },
       "actualizado": "2025-11-15T01:36:23.746-05:00",
@@ -22012,7 +22012,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 14,
+        "cantidad": 13,
         "disponible": true
       },
       "actualizado": "2025-11-15T01:36:23.683-05:00",
@@ -31186,7 +31186,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 30,
+        "cantidad": 29,
         "disponible": true
       },
       "actualizado": "2024-03-15T16:08:07.142-05:00",
@@ -31238,7 +31238,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 17,
+        "cantidad": 16,
         "disponible": true
       },
       "actualizado": "2024-03-15T16:08:07.142-05:00",
@@ -31296,7 +31296,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 229,
+        "cantidad": 226,
         "disponible": true
       },
       "actualizado": "2024-03-15T16:08:07.065-05:00",
@@ -31374,7 +31374,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 16,
+        "cantidad": 15,
         "disponible": true
       },
       "actualizado": "2024-03-15T16:08:07.142-05:00",
@@ -32906,7 +32906,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 34,
+        "cantidad": 33,
         "disponible": true
       },
       "actualizado": "2025-04-24T00:33:00.770-05:00",
@@ -32958,7 +32958,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 2,
         "disponible": true
       },
       "actualizado": "2025-10-27T17:39:33.392-05:00",
@@ -40380,8 +40380,8 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2026-11-20T22:51:51.142-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/33f7f5"
@@ -48482,7 +48482,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 4,
+        "cantidad": 3,
         "disponible": true
       },
       "actualizado": "2025-11-15T14:11:22.394-05:00",
@@ -48513,7 +48513,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 20,
+        "cantidad": 19,
         "disponible": true
       },
       "actualizado": "2025-11-15T14:11:22.330-05:00",
@@ -53345,7 +53345,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2026-12-04T23:18:56.412-05:00",
@@ -53955,7 +53955,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 2,
         "disponible": true
       },
       "actualizado": "2026-12-04T23:36:55.327-05:00",
@@ -54590,7 +54590,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 12,
+        "cantidad": 11,
         "disponible": true
       },
       "actualizado": "2026-05-15T17:18:42.062-05:00",
@@ -56219,7 +56219,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 4,
+        "cantidad": 3,
         "disponible": true
       },
       "actualizado": "2026-10-18T14:12:02.409-05:00",
@@ -56330,7 +56330,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 35,
+        "cantidad": 34,
         "disponible": true
       },
       "actualizado": "2026-10-18T14:12:02.269-05:00",
@@ -57707,8 +57707,8 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2026-08-19T12:07:51.128-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/f01af5"
@@ -57785,7 +57785,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 4,
+        "cantidad": 3,
         "disponible": true
       },
       "actualizado": "2026-08-19T12:07:51.128-05:00",
@@ -57817,7 +57817,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 12,
+        "cantidad": 9,
         "disponible": true
       },
       "actualizado": "2026-08-19T12:07:51.023-05:00",
@@ -58102,7 +58102,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 5,
+        "cantidad": 4,
         "disponible": true
       },
       "actualizado": "2025-06-28T21:42:16.059-05:00",
@@ -61859,7 +61859,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2026-12-05T01:53:47.454-05:00",
@@ -61917,7 +61917,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 6,
+        "cantidad": 5,
         "disponible": true
       },
       "actualizado": "2025-04-23T21:19:54.648-05:00",
@@ -64113,7 +64113,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 29,
+        "cantidad": 28,
         "disponible": true
       },
       "actualizado": "2025-09-29T22:55:33.828-05:00",
@@ -64165,7 +64165,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 7,
+        "cantidad": 6,
         "disponible": true
       },
       "actualizado": "2025-09-29T22:55:33.892-05:00",
@@ -64818,8 +64818,8 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2026-09-06T11:36:57.145-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/377221"
@@ -65035,7 +65035,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2026-09-06T11:50:31.600-05:00",
@@ -81393,7 +81393,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 19,
+        "cantidad": 18,
         "disponible": true
       },
       "actualizado": "2025-04-16T16:59:55.159-05:00",
@@ -81523,8 +81523,8 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2025-08-15T17:03:07.720-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/9308dd"
@@ -81653,7 +81653,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 10,
+        "cantidad": 9,
         "disponible": true
       },
       "actualizado": "2025-04-16T16:34:51.240-05:00",
@@ -81687,7 +81687,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 22,
+        "cantidad": 21,
         "disponible": true
       },
       "actualizado": "2025-04-16T16:34:51.167-05:00",
@@ -82299,8 +82299,8 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2025-12-18T09:36:06.148-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/900eb2"
@@ -82351,7 +82351,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2025-12-18T09:36:06.148-05:00",
@@ -82415,7 +82415,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 13,
+        "cantidad": 10,
         "disponible": true
       },
       "actualizado": "2025-04-16T11:49:56.424-05:00",
@@ -82519,8 +82519,8 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2025-12-18T09:36:06.148-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/80346a"
@@ -86567,7 +86567,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2026-09-06T12:33:57.584-05:00",
@@ -90098,7 +90098,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": -1,
+        "cantidad": -2,
         "disponible": false
       },
       "actualizado": "2024-08-09T15:29:00.733-05:00",
@@ -91809,7 +91809,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 173,
+        "cantidad": 172,
         "disponible": true
       },
       "actualizado": "2024-11-08T23:54:30.999-05:00",
@@ -95700,7 +95700,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 4,
+        "cantidad": 3,
         "disponible": true
       },
       "actualizado": "2026-12-05T02:01:18.553-05:00",
@@ -104013,7 +104013,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 2,
         "disponible": true
       },
       "actualizado": "2025-04-17T13:55:21.949-05:00",
@@ -105902,7 +105902,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 4,
+        "cantidad": 3,
         "disponible": true
       },
       "actualizado": "2024-12-02T12:06:18.294-05:00",
@@ -106951,7 +106951,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 8,
+        "cantidad": 6,
         "disponible": true
       },
       "actualizado": "2025-06-28T18:14:50.850-05:00",
@@ -107003,7 +107003,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2025-06-28T18:14:50.922-05:00",
@@ -114172,7 +114172,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2024-10-16T08:04:20.751-05:00",
@@ -114198,8 +114198,8 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2024-10-16T08:04:21.015-05:00",
       "enlace_cuanto": null
@@ -114652,7 +114652,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 7,
+        "cantidad": 6,
         "disponible": true
       },
       "actualizado": "2025-11-15T00:52:55.199-05:00",
@@ -114704,7 +114704,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 2,
+        "cantidad": 1,
         "disponible": true
       },
       "actualizado": "2026-07-21T17:04:54.227-05:00",
@@ -120701,8 +120701,8 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 1,
-        "disponible": true
+        "cantidad": 0,
+        "disponible": false
       },
       "actualizado": "2026-01-11T10:53:19.868-05:00",
       "enlace_cuanto": "https://cuanto.app/valenmakeup/w/60e770"
@@ -125701,7 +125701,7 @@
       ],
       "inventario": {
         "controlado": true,
-        "cantidad": 25,
+        "cantidad": 24,
         "disponible": true
       },
       "actualizado": "2025-10-01T13:40:18.097-05:00",
@@ -137788,7 +137788,7 @@
       "categorias": [],
       "inventario": {
         "controlado": true,
-        "cantidad": 3,
+        "cantidad": 2,
         "disponible": true
       },
       "actualizado": "2026-10-18T12:21:18.639-05:00",
